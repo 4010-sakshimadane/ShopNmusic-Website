@@ -1,0 +1,3 @@
+- [x] Center the "Shop Now" button in the hero section
+- [x] Enhance button design with gradient background, box-shadow, and hover effects
+- [x] Remove unnecessary margin-right from button
